@@ -1,0 +1,4 @@
+variant_name,structure_path
+control_antibody,/path/to/structures/control_antibody.maegz
+variant_A,/path/to/structures/variant_A.maegz
+variant_B,/path/to/structures/variant_B.maegz

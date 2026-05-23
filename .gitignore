@@ -1,0 +1,28 @@
+# Nextflow
+.nextflow*
+work/
+results/
+
+# Python
+__pycache__/
+*.pyc
+.Python
+env/
+venv/
+
+# Logs
+*.log
+
+# Testing
+test_data/output/
+
+# System
+.DS_Store
+.idea/
+.vscode/
+
+# Test data (keep structure, ignore outputs)
+test_data/output/
+test_data/*.maegz
+test_data/*.cms
+test_data/*.log
