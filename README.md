@@ -179,6 +179,8 @@ nextflow run workflows/analysis.nf \
 
 ## 6. Pipeline Architecture
 
+**For detailed workflow diagrams and module dependencies, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**
+
 ```
 Production Pipeline:
   Input: .maegz structures
